@@ -20,6 +20,13 @@
 
 html {
   scroll-behavior: smooth;
+  /* Pas de barre de défilement visible (elle dessinait une bande grise sur le
+     bord droit, par-dessus le header) : la page défile toujours à la molette,
+     au pavé tactile, au doigt et au clavier. */
+  scrollbar-width: none;
+}
+html::-webkit-scrollbar {
+  display: none;
 }
 
 body {
@@ -90,6 +97,17 @@ button {
 /* Pause des marquees au survol (équivalent style-hover de la maquette) */
 .v-marquee:hover {
   animation-play-state: paused;
+}
+
+/* Header de l'accueil : occupe exactement l'écran visible sous la barre de
+   navigation (74 px), quel que soit l'appareil — aucune bande de la section
+   suivante n'apparaît en bas au chargement. 100svh = hauteur visible avec les
+   barres du navigateur mobile affichées (repli 100vh pour les vieux navigateurs).
+   Sur un écran trop bas (téléphone à l'horizontale), le contenu garde sa place
+   et le header s'allonge plutôt que de rogner le texte. */
+.v-hero {
+  min-height: calc(100vh - 74px);
+  min-height: calc(100svh - 74px);
 }
 
 /* Les ancres internes ne passent pas sous la barre de navigation collante. */

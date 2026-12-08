@@ -4,7 +4,7 @@ import Button from '../components/ds/Button.jsx'
 /** Adresse inconnue : message court et retour vers l'accueil ou le contact. */
 export default function NotFound({ navigate }) {
   return (
-    <div style={{ animation: 'vRise .45s var(--ease-out) both' }}>
+    <div>
       <section style={{ background: 'var(--surface-page)', padding: 'clamp(96px,14vw,160px) 0' }}>
         <div style={{ ...WRAP, textAlign: 'center' }}>
           <span

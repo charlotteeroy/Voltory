@@ -64,7 +64,7 @@ const TABLEAU_CHIPS = ['Courant rétabli chaque soir', '≈ 2 jours', 'Imprévu 
 
 export default function Electricite({ navigate }) {
   return (
-    <div style={{ animation: 'vRise .45s var(--ease-out) both' }}>
+    <div>
       <ServiceHero
         eyebrow="Électricité générale"
         title="Une installation sûre, du tableau à la dernière prise"

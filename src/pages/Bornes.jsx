@@ -157,7 +157,7 @@ function SolutionCard({ s }) {
 
 export default function Bornes({ navigate }) {
   return (
-    <div style={{ animation: 'vRise .45s var(--ease-out) both' }}>
+    <div>
       <ServiceHero
         eyebrow="Bornes de recharge"
         title="Rechargez votre véhicule électrique à la maison"

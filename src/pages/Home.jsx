@@ -10,7 +10,7 @@ import CtaBand from '../components/CtaBand.jsx'
    Le simulateur solaire vit sur la page Photovoltaïque. */
 export default function Home({ navigate }) {
   return (
-    <div style={{ animation: 'vRise .45s var(--ease-out) both' }}>
+    <div>
       <HeroCarousel onContact={() => navigate('contact')} />
       <Metiers onOpen={navigate} />
       <BeforeAfterSection />
