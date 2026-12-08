@@ -118,6 +118,24 @@ button {
   padding-bottom: 55px;
   padding-bottom: calc(55px + 100lvh - 100svh);
 }
+/* Téléphones et tablettes (écran tactile) : Safari iOS 26 montre la page
+   jusqu'à ~34 pt SOUS la limite 100lvh − 74 px, puis peint lui-même la bande
+   du bas avec la couleur de la page à cet endroit — on y voyait le gris clair
+   de « Nos métiers » (mesuré sur simulateurs iPhone 16e, 17, Air, 17 Pro Max).
+   Le header y prend donc l'écran entier (100lvh, sans retrancher la navigation)
+   et dépasse un peu sous la barre ; la marge basse grandit d'autant (74 px) pour
+   que le texte, le bouton et les pastilles restent au-dessus de la barre.
+   Sur ordinateur (souris), le réglage exact ci-dessus est conservé. */
+@media (hover: none) and (pointer: coarse) {
+  .v-hero {
+    min-height: 100vh;
+    min-height: 100lvh;
+  }
+  .v-hero-content {
+    padding-bottom: 129px;
+    padding-bottom: calc(129px + 100lvh - 100svh);
+  }
+}
 
 /* Les ancres internes ne passent pas sous la barre de navigation collante. */
 section[id] {
