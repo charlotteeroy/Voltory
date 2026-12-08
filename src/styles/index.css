@@ -99,15 +99,24 @@ button {
   animation-play-state: paused;
 }
 
-/* Header de l'accueil : occupe exactement l'écran visible sous la barre de
-   navigation (74 px), quel que soit l'appareil — aucune bande de la section
-   suivante n'apparaît en bas au chargement. 100svh = hauteur visible avec les
-   barres du navigateur mobile affichées (repli 100vh pour les vieux navigateurs).
-   Sur un écran trop bas (téléphone à l'horizontale), le contenu garde sa place
-   et le header s'allonge plutôt que de rogner le texte. */
+/* Header de l'accueil : remplit tout l'écran sous la barre de navigation (74 px),
+   sur tout appareil — aucune bande de la section suivante n'apparaît en bas.
+   100lvh = écran entier, y compris la zone sous les barres du navigateur mobile :
+   Safari iOS 26 pose sa barre d'adresse en verre PAR-DESSUS la page, le header
+   doit donc passer dessous (avec 100svh, on voyait la section suivante à travers).
+   Repli 100vh (= écran entier sur iOS et Android) pour les vieux navigateurs.
+   Sur un écran trop bas (téléphone à l'horizontale), le header s'allonge plutôt
+   que de rogner le texte. */
 .v-hero {
   min-height: calc(100vh - 74px);
-  min-height: calc(100svh - 74px);
+  min-height: calc(100lvh - 74px);
+}
+/* Marge basse du contenu : 55 px + la hauteur des barres du navigateur
+   (100lvh − 100svh, nulle sur ordinateur), pour que le texte, le bouton et les
+   pastilles restent au-dessus de la barre d'adresse au lieu de passer dessous. */
+.v-hero-content {
+  padding-bottom: 55px;
+  padding-bottom: calc(55px + 100lvh - 100svh);
 }
 
 /* Les ancres internes ne passent pas sous la barre de navigation collante. */
