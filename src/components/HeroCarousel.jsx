@@ -76,7 +76,8 @@ export default function HeroCarousel({ onContact }) {
 
   return (
     <section
-      // Hauteur : tout l'écran sous la barre de navigation (classe .v-hero, index.css).
+      // Hauteur : tout l'écran sous la barre de navigation, y compris sous la barre
+      // d'adresse de Safari iOS (classe .v-hero, index.css).
       className="v-hero"
       style={{
         position: 'relative',
@@ -114,10 +115,14 @@ export default function HeroCarousel({ onContact }) {
         }}
       />
       <div
+        // Marge basse (au-dessus des barres du navigateur mobile) : .v-hero-content, index.css.
+        className="v-hero-content"
         style={{
           // Aligné sur le logo de la barre de navigation (même marge gauche).
           // Marge haute : le titre ne colle pas à la barre quand l'écran est bas.
-          padding: `48px ${NAV_GUTTER} 55px`,
+          paddingTop: '48px',
+          paddingLeft: NAV_GUTTER,
+          paddingRight: NAV_GUTTER,
           position: 'relative',
           zIndex: 2,
           width: '100%',
