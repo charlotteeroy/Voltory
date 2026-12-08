@@ -498,7 +498,7 @@ export default function Contact({ navigate, from }) {
   }
 
   return (
-    <div style={{ animation: 'vRise .45s var(--ease-out) both' }}>
+    <div>
       <section style={{ background: 'var(--surface-page)', padding: '64px 0 96px' }}>
         <div style={WRAP}>
           <div style={{ maxWidth: '64ch', marginBottom: '36px' }}>

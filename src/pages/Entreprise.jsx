@@ -110,7 +110,7 @@ function EngColumn({ items, animation, dark }) {
 
 export default function Entreprise({ navigate }) {
   return (
-    <div style={{ animation: 'vRise .45s var(--ease-out) both' }}>
+    <div>
       {/* Histoire */}
       <section style={{ background: 'var(--surface-page)', padding: '80px 0 0' }}>
         <div style={{ ...WRAP, display: 'flex', flexWrap: 'wrap', gap: '48px', alignItems: 'center' }}>

@@ -54,7 +54,7 @@ function PhoneMockup() {
 
 export default function Photovoltaique({ navigate }) {
   return (
-    <div style={{ animation: 'vRise .45s var(--ease-out) both' }}>
+    <div>
       <ServiceHero
         eyebrow="Panneaux photovoltaïques"
         title="Produisez votre propre électricité"

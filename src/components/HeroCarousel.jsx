@@ -76,12 +76,13 @@ export default function HeroCarousel({ onContact }) {
 
   return (
     <section
+      // Hauteur : tout l'écran sous la barre de navigation (classe .v-hero, index.css).
+      className="v-hero"
       style={{
         position: 'relative',
         overflow: 'hidden',
         background: 'var(--petrole-800)',
         color: 'var(--text-on-dark)',
-        minHeight: 'clamp(560px,88vh,860px)',
         display: 'flex',
         alignItems: 'flex-end',
       }}
@@ -115,7 +116,8 @@ export default function HeroCarousel({ onContact }) {
       <div
         style={{
           // Aligné sur le logo de la barre de navigation (même marge gauche).
-          padding: `0 ${NAV_GUTTER} 55px`,
+          // Marge haute : le titre ne colle pas à la barre quand l'écran est bas.
+          padding: `48px ${NAV_GUTTER} 55px`,
           position: 'relative',
           zIndex: 2,
           width: '100%',
