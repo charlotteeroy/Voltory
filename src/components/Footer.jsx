@@ -137,6 +137,17 @@ export default function Footer({ navigate }) {
         <span>
           RGE QualiPV · SIRET 498 685 692 00044 · RCS Angers · Garantie décennale APRIL
         </span>
+        <span>
+          Site réalisé par{' '}
+          <a
+            href="https://infinitedesign.fr"
+            target="_blank"
+            rel="noopener"
+            style={{ color: 'inherit', textDecoration: 'underline' }}
+          >
+            Infinite Studio
+          </a>
+        </span>
       </div>
     </footer>
   )
